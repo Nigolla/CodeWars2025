@@ -1,0 +1,67 @@
+@font-face {
+    font-family: 'pixelFont';
+    src: url('fonts/VCR_OSD_MONO_1.001.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'pixelBgFont';
+    src: url('fonts/Ithaca-LVB75.ttf') format('truetype');
+}
+
+
+
+
+.bg::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("photos/tablet.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px; 
+  margin-top: 10vh;
+}
+
+.btn {
+  font-family: 'pixelBgFont', sans-serif;
+  font-size: 15vh;
+  margin-top: 10vh;
+  color: rgb(5, 184, 5);
+  background: none;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+p{
+  color:  rgb(5, 184, 5) ;
+  text-align: center;
+  font-family: 'pixelBgFont', sans-serif;
+  font-size: 5vh;
+}
+b{
+  color:  rgb(5, 184, 5) ;
+  text-align: center;
+  font-family: 'pixelBgFont', sans-serif;
+  font-size: 5vh;
+}
+button{
+  margin-left: 5vw;
+  align-items: center;
+}
+.td{
+  border:5px solid yellow;
+  padding:25px;
+  width:300px;
+  vertical-align:top;
+}
